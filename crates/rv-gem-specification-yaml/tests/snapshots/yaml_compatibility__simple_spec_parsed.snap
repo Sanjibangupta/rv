@@ -26,10 +26,14 @@ Specification {
     specification_version: 4,
     date: "",
     authors: [
-        "Test Author",
+        Some(
+            "Test Author",
+        ),
     ],
     email: [
-        "test@example.com",
+        Some(
+            "test@example.com",
+        ),
     ],
     homepage: Some(
         "https://example.com/simple-gem",

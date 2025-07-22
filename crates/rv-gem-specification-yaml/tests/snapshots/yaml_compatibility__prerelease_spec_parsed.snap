@@ -29,7 +29,9 @@ Specification {
     specification_version: 4,
     date: "",
     authors: [
-        "Alpha Developer",
+        Some(
+            "Alpha Developer",
+        ),
     ],
     email: [],
     homepage: None,
